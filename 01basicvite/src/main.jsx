@@ -24,5 +24,5 @@ const anotherElement = (
 )
 
 createRoot(document.getElementById('root')).render(
-    anotherElement 
+    <App />
 )
