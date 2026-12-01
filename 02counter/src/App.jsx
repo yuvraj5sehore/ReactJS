@@ -11,7 +11,13 @@ function App() {
     setCounter(counter);
 
   }
+  if(counter >20){
+    counter = 20;
+  }
 
+  if(counter < 0){
+    counter = 0;
+  }
   const removeValue = () =>{
     counter = counter - 1;
     setCounter(counter);
@@ -24,11 +30,11 @@ function App() {
 
      <button 
      onClick={addValue}
-     >Add value</button>
+     >Add value{counter}</button>
      <br />
      <button 
      onClick={removeValue}
-     >Remove value</button>
+     >Remove value{counter}</button>
     </>
   )
 }
