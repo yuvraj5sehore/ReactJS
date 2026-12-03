@@ -7,8 +7,11 @@ function App() {
   let[counter,setCounter] = useState(10);
   
   const addValue = () =>{
-    counter = counter + 1;
-    setCounter(counter);
+    // counter = counter + 1;
+    setCounter(counter=>counter+1);
+    setCounter(counter=>counter+1);
+    setCounter(counter=>counter+1);
+    setCounter(counter=>counter+1);
 
   }
   if(counter >20){
